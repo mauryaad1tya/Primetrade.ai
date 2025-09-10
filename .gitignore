@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+bot.log
+.idea/
+.vscode/
+.DS_Store
+report.pdf
